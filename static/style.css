@@ -7,3 +7,7 @@
 .brand-logo{width:170px;height:82px;object-fit:cover;object-position:center 54%}.footer-brand .brand-logo{width:140px;height:68px}.hero-symbol{width:100%;height:100%;object-fit:contain;mix-blend-mode:screen;filter:drop-shadow(0 12px 38px rgba(0,0,0,.35))}@media(max-width:620px){.brand-logo{width:160px;height:76px}.footer-brand .brand-logo{width:132px;height:64px}.hero-symbol{width:100%;height:100%}}
 
 .hero-symbol{mix-blend-mode:normal;filter:none}
+
+.hero-art .hero-symbol{width:84%;height:84%}@media(max-width:620px){.hero-art{width:74%;height:40%;right:3%;bottom:62px}.hero-art .hero-symbol{width:84%;height:84%}}
+
+.header .brand-logo{width:220px;height:72px;object-fit:contain;object-position:center}.footer-brand .brand-logo{object-fit:cover}@media(max-width:620px){.header .brand-logo{width:200px;height:66px}}
