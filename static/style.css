@@ -15,3 +15,5 @@
 .experience-logo{width:88%;max-width:640px;max-height:62%;height:auto;object-fit:contain;position:relative;z-index:2;filter:drop-shadow(0 8px 25px rgba(0,0,0,.4))}@media(max-width:620px){.experience-logo{width:88%;max-width:430px;max-height:58%}}
 
 .header .brand-logo{filter:blur(.7px)}.footer-brand .brand-logo{width:185px;height:60px;object-fit:contain}@media(max-width:620px){.footer-brand .brand-logo{width:160px;height:50px}}
+
+.contact-mark-logo{display:block;width:220px;height:70px;object-fit:contain;object-position:left center;margin-top:58px;opacity:.27;filter:blur(.9px)}@media(max-width:620px){.contact-mark-logo{width:190px;height:60px;margin-top:22px}}

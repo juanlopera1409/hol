@@ -63,7 +63,7 @@
     <section class="quote-band"><span class="quote-mark">“</span><p>Los buenos eventos se sienten.<br><em>La buena logística se nota.</em></p><span class="quote-side">DAV — LOGÍSTICA &amp; EVENTOS</span></section>
 
     <section class="contact section-pad" id="contacto">
-      <div class="contact-copy"><p class="eyebrow"><span></span> EMPECEMOS POR UNA CONVERSACIÓN</p><h2>¿Qué tienes<br>en <em>mente?</em></h2><p>Cuéntanos un poco sobre tu evento y nos pondremos en contacto para conocer los detalles.</p><div class="contact-mark">DAV<span>✳</span></div></div>
+      <div class="contact-copy"><p class="eyebrow"><span></span> EMPECEMOS POR UNA CONVERSACIÓN</p><h2>¿Qué tienes<br>en <em>mente?</em></h2><p>Cuéntanos un poco sobre tu evento y nos pondremos en contacto para conocer los detalles.</p><img class="contact-mark-logo" src="{{ url_for('static', filename='dav-header-full.png') }}" alt="DAV Logística y Eventos"></div>
       <div class="contact-form-wrap">
         {% if sent %}<div class="form-alert success" role="status">¡Gracias! Recibimos tus datos. Esta demo aún requiere conectar el canal de contacto oficial de DAV.</div>{% endif %}
         {% if error %}<div class="form-alert" role="alert">{{ error }}</div>{% endif %}
