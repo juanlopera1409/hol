@@ -70,7 +70,25 @@
         <form action="{{ url_for('contact') }}" method="post">
           <label>Tu nombre<input type="text" name="nombre" placeholder="¿Cómo te llamas?" required></label>
           <label>Correo electrónico<input type="email" name="correo" placeholder="nombre@correo.com" required></label>
-          <label>¿Qué estás organizando?<select name="tipo_evento" required><option value="" disabled selected>Selecciona una opción</option><option>Sonido Line Array e iluminación</option><option>Pantallas LED</option><option>Pistas LED</option><option>Plataforma 360</option><option>Efectos visuales</option><option>Otro servicio</option></select></label>
+          <fieldset class="choice-group event-choices"><legend>¿Qué tipo de evento estás organizando? <span>Puedes elegir varios</span></legend><div class="choice-options">
+            <label class="choice-option"><input class="event-type" type="checkbox" name="tipos_evento" value="Fiesta de 15 años"><span>Fiesta de 15 años</span></label>
+            <label class="choice-option"><input class="event-type" type="checkbox" name="tipos_evento" value="Matrimonio"><span>Matrimonio</span></label>
+            <label class="choice-option"><input class="event-type" type="checkbox" name="tipos_evento" value="Evento grande"><span>Evento grande</span></label>
+            <label class="choice-option"><input class="event-type" type="checkbox" name="tipos_evento" value="Baby shower"><span>Baby shower</span></label>
+            <label class="choice-option"><input class="event-type" type="checkbox" name="tipos_evento" value="Primera comunión"><span>Primera comunión</span></label>
+            <label class="choice-option"><input class="event-type" type="checkbox" name="tipos_evento" value="Graduación"><span>Graduación</span></label>
+            <label class="choice-option"><input class="event-type" type="checkbox" name="tipos_evento" value="Cumpleaños"><span>Cumpleaños</span></label>
+            <label class="choice-option"><input class="event-type" type="checkbox" name="tipos_evento" value="Evento empresarial"><span>Evento empresarial</span></label>
+            <label class="choice-option"><input class="event-type" type="checkbox" name="tipos_evento" value="Otro evento"><span>Otro evento</span></label>
+          </div></fieldset>
+          <fieldset class="choice-group"><legend>¿Qué servicios quieres incluir? <span>Selecciona los que necesites</span></legend><div class="choice-options">
+            <label class="choice-option"><input type="checkbox" name="servicios" value="Sonido Line Array e iluminación"><span>Sonido Line Array e iluminación</span></label>
+            <label class="choice-option"><input type="checkbox" name="servicios" value="Pantallas LED"><span>Pantallas LED</span></label>
+            <label class="choice-option"><input type="checkbox" name="servicios" value="Pistas LED"><span>Pistas LED</span></label>
+            <label class="choice-option"><input type="checkbox" name="servicios" value="Plataforma 360"><span>Plataforma 360</span></label>
+            <label class="choice-option"><input type="checkbox" name="servicios" value="Efectos visuales"><span>Efectos visuales</span></label>
+            <label class="choice-option"><input type="checkbox" name="servicios" value="Otro servicio"><span>Otro servicio</span></label>
+          </div></fieldset>
           <label>Cuéntanos un poco más<textarea name="mensaje" rows="3" placeholder="Fecha, lugar, número de personas..." required></textarea></label>
           <button class="button button-red submit-button" type="submit">Preparar solicitud <span>↗</span></button>
           <p class="form-note">Al enviar, tus datos se muestran únicamente en esta demostración local.</p>

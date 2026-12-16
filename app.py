@@ -62,10 +62,10 @@ def contact():
     form_data = {
         "nombre": request.form.get("nombre", "").strip(),
         "correo": request.form.get("correo", "").strip(),
-        "tipo_evento": request.form.get("tipo_evento", "").strip(),
         "mensaje": request.form.get("mensaje", "").strip(),
     }
-    if not all(form_data.values()):
+    event_types = request.form.getlist("tipos_evento")
+    if not all(form_data.values()) or not event_types:
         return render_template("index.html", services=SERVICES, business=BUSINESS, sent=False,
                                error="Completa todos los campos para preparar tu solicitud."), 400
     return render_template("index.html", services=SERVICES, business=BUSINESS, sent=True)
