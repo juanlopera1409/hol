@@ -11,3 +11,5 @@
 .hero-art .hero-symbol{width:84%;height:84%}@media(max-width:620px){.hero-art{width:74%;height:40%;right:3%;bottom:62px}.hero-art .hero-symbol{width:84%;height:84%}}
 
 .header .brand-logo{width:220px;height:72px;object-fit:contain;object-position:center}.footer-brand .brand-logo{object-fit:cover}@media(max-width:620px){.header .brand-logo{width:200px;height:66px}}
+
+.experience-logo{width:88%;max-width:640px;max-height:62%;height:auto;object-fit:contain;position:relative;z-index:2;filter:drop-shadow(0 8px 25px rgba(0,0,0,.4))}@media(max-width:620px){.experience-logo{width:88%;max-width:430px;max-height:58%}}
