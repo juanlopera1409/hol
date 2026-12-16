@@ -25,3 +25,5 @@
 .choice-options{grid-template-columns:repeat(3,minmax(0,1fr));align-content:start}@media(max-width:850px){.choice-options{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 .intro-logo{position:absolute;right:9%;bottom:30px;width:180px;height:58px;object-fit:contain;filter:brightness(0) opacity(.38)}.choice-options{grid-auto-flow:column;grid-template-rows:repeat(3,auto)}.choice-group:not(.event-choices) .choice-options{grid-template-rows:repeat(2,auto)}@media(max-width:850px){.event-choices .choice-options{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(5,auto)}.choice-group:not(.event-choices) .choice-options{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,auto)}}@media(max-width:620px){.intro-logo{right:7%;bottom:25px;width:155px;height:48px}}
+
+.contact .choice-options .choice-option{grid-column:auto}.contact form>label:nth-of-type(3){grid-column:1/-1}
