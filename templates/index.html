@@ -65,7 +65,6 @@
     <section class="contact section-pad" id="contacto">
       <div class="contact-copy"><p class="eyebrow"><span></span> EMPECEMOS POR UNA CONVERSACIÓN</p><h2>¿Qué tienes<br>en <em>mente?</em></h2><p>Cuéntanos un poco sobre tu evento y nos pondremos en contacto para conocer los detalles.</p><div class="contact-details"><a href="{{ business.whatsapp_url }}" target="_blank" rel="noopener"><span>WHATSAPP</span><i>↗</i><b>{{ business.phone_display }}</b></a><a href="{{ business.instagram_url }}" target="_blank" rel="noopener"><span>INSTAGRAM</span><i>↗</i><b>{{ business.instagram_handle }}</b></a></div><img class="contact-mark-logo" src="{{ url_for('static', filename='dav-header-full.png') }}" alt="DAV Logística y Eventos"></div>
       <div class="contact-form-wrap">
-        {% if sent %}<div class="form-alert success" role="status">¡Gracias! Recibimos tus datos. Esta demo aún requiere conectar el canal de contacto oficial de DAV.</div>{% endif %}
         {% if error %}<div class="form-alert" role="alert">{{ error }}</div>{% endif %}
         <form action="{{ url_for('contact') }}" method="post">
           <label>Tu nombre<input type="text" name="nombre" placeholder="¿Cómo te llamas?" required></label>
@@ -90,8 +89,8 @@
             <label class="choice-option"><input type="checkbox" name="servicios" value="Otro servicio"><span>Otro servicio</span></label>
           </div></fieldset>
           <label>Cuéntanos un poco más<textarea name="mensaje" rows="3" placeholder="Fecha, lugar, número de personas..." required></textarea></label>
-          <button class="button button-red submit-button" type="submit">Preparar solicitud <span>↗</span></button>
-          <p class="form-note">Al enviar, tus datos se muestran únicamente en esta demostración local.</p>
+          <button class="button button-red submit-button" type="submit">Continuar en WhatsApp <span>↗</span></button>
+          <p class="form-note">WhatsApp abrirá un mensaje para que lo revises y confirmes el envío.</p>
         </form>
       </div>
     </section>

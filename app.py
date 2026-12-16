@@ -1,12 +1,14 @@
-from flask import Flask, render_template, request
+from urllib.parse import quote
+
+from flask import Flask, redirect, render_template, request
 
 
 app = Flask(__name__)
 
 BUSINESS = {
-    "phone_display": "320 757 5457",
-    "phone_link": "+573207575457",
-    "whatsapp_url": "https://wa.me/573207575457",
+    "phone_display": "313 777 6797",
+    "phone_link": "+573137776797",
+    "whatsapp_url": "https://wa.me/573137776797",
     "instagram_url": "https://www.instagram.com/djdavlogistica/",
     "instagram_handle": "@djdavlogistica",
 }
@@ -57,18 +59,26 @@ def home():
 
 @app.post("/contacto")
 def contact():
-    # Esta primera versión deja la solicitud lista para conectar con el canal
-    # de contacto que DAV elija (correo o WhatsApp), sin fingir que fue enviada.
+    # Prepara el mensaje y abre WhatsApp; la persona confirma el envío allí.
     form_data = {
         "nombre": request.form.get("nombre", "").strip(),
         "correo": request.form.get("correo", "").strip(),
         "mensaje": request.form.get("mensaje", "").strip(),
     }
     event_types = request.form.getlist("tipos_evento")
+    services = request.form.getlist("servicios")
     if not all(form_data.values()) or not event_types:
         return render_template("index.html", services=SERVICES, business=BUSINESS, sent=False,
                                error="Completa todos los campos para preparar tu solicitud."), 400
-    return render_template("index.html", services=SERVICES, business=BUSINESS, sent=True)
+    message = "\n".join([
+        "Hola DAV, quiero solicitar una cotización.",
+        f"Nombre: {form_data['nombre']}",
+        f"Correo: {form_data['correo']}",
+        f"Tipo de evento: {', '.join(event_types)}",
+        f"Servicios: {', '.join(services) if services else 'Por definir'}",
+        f"Detalles: {form_data['mensaje']}",
+    ])
+    return redirect(f"{BUSINESS['whatsapp_url']}?text={quote(message)}")
 
 
 if __name__ == "__main__":

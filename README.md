@@ -21,7 +21,7 @@ Sitio web inicial hecho con Python y Flask.
 
 4. Abre http://127.0.0.1:5000 en el navegador.
 
-El formulario ya valida los datos y muestra una confirmación visual. Para recibir solicitudes de verdad, falta conectarlo al correo o WhatsApp oficial de DAV.
+El formulario valida los datos y abre WhatsApp con el tipo de evento, servicios y detalles ya escritos. La persona revisa el mensaje y pulsa Enviar en WhatsApp. Durante las pruebas, el destino es **313 777 6797**; cámbialo en `BUSINESS["whatsapp_url"]` en `app.py` antes de publicar el sitio oficialmente.
 
 ## Publicar en internet con Render
 
@@ -34,4 +34,4 @@ El formulario ya valida los datos y muestra una confirmación visual. Para recib
 
 4. Cuando termine la publicación, Render te dará un enlace público `onrender.com` para compartir.
 
-En el plan gratuito, la web puede tardar un poco en abrir después de un periodo sin visitas. Antes de promocionarla, conecta el formulario al correo o WhatsApp oficial: hoy solo muestra una confirmación y no entrega los mensajes.
+En el plan gratuito, la web puede tardar un poco en abrir después de un periodo sin visitas.
