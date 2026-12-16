@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b18">
+  <meta name="description" content="DAV Logística y Eventos. Planeamos y coordinamos experiencias memorables con atención a cada detalle.">
+  <title>DAV | Logística y Eventos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="topline"><span>HACEMOS QUE CADA DETALLE CUENTE</span><span class="topline-right"><i></i> LOGÍSTICA · PRODUCCIÓN · EVENTOS</span></div>
+  <header class="header">
+    <a class="brand" href="#inicio" aria-label="DAV, inicio"><img class="brand-logo" src="{{ url_for('static', filename='dav-logo.jpg') }}" alt="DAV Logística y Eventos"></a>
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="#servicios">Servicios</a><a href="#experiencia">Experiencia</a><a href="#nosotros">Nosotros</a>
+      <a class="nav-cta" href="#contacto">Hablemos <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-glow"></div><div class="hero-grid"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> DAV LOGÍSTICA Y EVENTOS</p>
+        <h1>Ideas que se mueven.<br><em>Momentos que quedan.</em></h1>
+        <p class="hero-copy">Planeamos y coordinamos experiencias con la energía, el cuidado y la logística que cada ocasión merece.</p>
+        <div class="hero-actions"><a class="button button-red" href="#contacto">Cuéntanos tu idea <span>↗</span></a><a class="text-link" href="#servicios">Conoce lo que hacemos <span>↓</span></a></div>
+        <div class="hero-meta"><span><b>01</b> / 03 — PENSAMOS CONTIGO</span><div class="hero-lines"><i></i><i></i><i></i></div></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-ring ring-one"></div><div class="art-ring ring-two"></div>
+        <div class="art-red"></div><div class="art-core"><span>DAV</span><small>MAKE IT<br>MATTER</small></div>
+        <div class="art-label label-top">EVENT<br><b>LOGISTICS</b></div><div class="art-label label-bottom"><span>EST.</span> EVERY DETAIL<br>HAS A PURPOSE</div>
+        <div class="art-cross">+</div><div class="art-dot"></div>
+      </div>
+      <a class="scroll-cue" href="#servicios"><span></span> DESLIZA PARA EXPLORAR</a>
+    </section>
+
+    <section class="intro section-pad" id="nosotros">
+      <div class="intro-kicker"><span class="red-rule"></span> LO HACEMOS POSIBLE</div>
+      <div class="intro-body"><h2>De la primera idea<br>al <span>último detalle.</span></h2><div><p>Un evento inolvidable no sucede por casualidad. Detrás hay planificación, coordinación y un equipo que entiende lo que quieres lograr.</p><p>En DAV unimos logística y creatividad para hacer que cada encuentro se sienta pensado especialmente para ti.</p><a class="under-link" href="#contacto">Así empieza todo <span>↗</span></a></div></div>
+      <div class="intro-stamp"><span>DAV</span><small>LOGÍSTICA<br>&amp; EVENTOS</small></div>
+    </section>
+
+    <section class="services section-pad" id="servicios">
+      <div class="section-heading"><div><p class="eyebrow dark"><span></span> LO QUE HACEMOS</p><h2>Todo en su lugar.<br><em>A tiempo. Con intención.</em></h2></div><p class="heading-note">Un equipo para ayudarte a llevar<br>tu evento de la idea a la realidad.</p></div>
+      <div class="service-grid">
+        {% for service in services %}
+        <article class="service-card">
+          <div class="service-top"><span>{{ service.number }} / SERVICIO</span><span class="service-symbol">{{ service.symbol }}</span></div>
+          <p class="service-tag">{{ service.tag }}</p><h3>{{ service.title }}</h3><p class="service-description">{{ service.description }}</p>
+          <a href="#contacto" class="card-arrow" aria-label="Consultar por {{ service.title }}">↗</a>
+        </article>
+        {% endfor %}
+      </div>
+    </section>
+
+    <section class="experience" id="experiencia">
+      <div class="experience-image"><div class="image-stamp"><span>DAV</span><i>✳</i></div><span class="image-caption">CADA EVENTO, UNA HISTORIA</span><div class="image-orbit"></div></div>
+      <div class="experience-copy"><p class="eyebrow"><span></span> UNA EXPERIENCIA DAV</p><h2>El detrás de escena<br>también <em>importa.</em></h2><p>Nos ocupamos de coordinar lo que pasa antes, durante y después. Así puedes estar presente en lo que de verdad importa: disfrutar el momento.</p><div class="experience-points"><div><span>01</span><p><b>Escuchamos</b><small>Entendemos tu idea y tus prioridades.</small></p></div><div><span>02</span><p><b>Planeamos</b><small>Organizamos los detalles y los tiempos.</small></p></div><div><span>03</span><p><b>Coordinamos</b><small>Acompañamos la ejecución en sitio.</small></p></div></div><a class="button button-outline" href="#contacto">Hagamos equipo <span>↗</span></a></div>
+    </section>
+
+    <section class="quote-band"><span class="quote-mark">“</span><p>Los buenos eventos se sienten.<br><em>La buena logística se nota.</em></p><span class="quote-side">DAV — LOGÍSTICA &amp; EVENTOS</span></section>
+
+    <section class="contact section-pad" id="contacto">
+      <div class="contact-copy"><p class="eyebrow"><span></span> EMPECEMOS POR UNA CONVERSACIÓN</p><h2>¿Qué tienes<br>en <em>mente?</em></h2><p>Cuéntanos un poco sobre tu evento y nos pondremos en contacto para conocer los detalles.</p><div class="contact-mark">DAV<span>✳</span></div></div>
+      <div class="contact-form-wrap">
+        {% if sent %}<div class="form-alert success" role="status">¡Gracias! Recibimos tus datos. Esta demo aún requiere conectar el canal de contacto oficial de DAV.</div>{% endif %}
+        {% if error %}<div class="form-alert" role="alert">{{ error }}</div>{% endif %}
+        <form action="{{ url_for('contact') }}" method="post">
+          <label>Tu nombre<input type="text" name="nombre" placeholder="¿Cómo te llamas?" required></label>
+          <label>Correo electrónico<input type="email" name="correo" placeholder="nombre@correo.com" required></label>
+          <label>¿Qué estás organizando?<select name="tipo_evento" required><option value="" disabled selected>Selecciona una opción</option><option>Evento empresarial</option><option>Celebración social</option><option>Logística y coordinación</option><option>Otro tipo de evento</option></select></label>
+          <label>Cuéntanos un poco más<textarea name="mensaje" rows="3" placeholder="Fecha, lugar, número de personas..." required></textarea></label>
+          <button class="button button-red submit-button" type="submit">Preparar solicitud <span>↗</span></button>
+          <p class="form-note">Al enviar, tus datos se muestran únicamente en esta demostración local.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand footer-brand" href="#inicio"><img class="brand-logo" src="{{ url_for('static', filename='dav-logo.jpg') }}" alt="DAV Logística y Eventos"></a><p>Hacemos que cada detalle cuente.</p><a href="#inicio" class="back-top">VOLVER ARRIBA ↑</a><small>© 2026 DAV Logística y Eventos</small></footer>
+  <script src="{{ url_for('static', filename='site.js') }}"></script>
+</body>
+</html>
