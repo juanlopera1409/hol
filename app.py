@@ -6,9 +6,9 @@ from flask import Flask, redirect, render_template, request
 app = Flask(__name__)
 
 BUSINESS = {
-    "phone_display": "313 777 6797",
-    "phone_link": "+573137776797",
-    "whatsapp_url": "https://wa.me/573137776797",
+    "phone_display": "320 757 5457",
+    "phone_link": "+573207575457",
+    "whatsapp_url": "https://wa.me/573207575457",
     "instagram_url": "https://www.instagram.com/djdavlogistica/",
     "instagram_handle": "@djdavlogistica",
 }

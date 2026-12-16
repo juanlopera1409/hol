@@ -21,7 +21,7 @@ Sitio web inicial hecho con Python y Flask.
 
 4. Abre http://127.0.0.1:5000 en el navegador.
 
-El formulario valida los datos y abre WhatsApp con el tipo de evento, servicios y detalles ya escritos. La persona revisa el mensaje y pulsa Enviar en WhatsApp. Durante las pruebas, el destino es **313 777 6797**; cámbialo en `BUSINESS["whatsapp_url"]` en `app.py` antes de publicar el sitio oficialmente.
+El formulario valida los datos y abre WhatsApp con el tipo de evento, servicios y detalles ya escritos. La persona revisa el mensaje y pulsa Enviar en WhatsApp. El destino configurado es **320 757 5457**; puedes cambiarlo en `BUSINESS["whatsapp_url"]` en `app.py`.
 
 ## Publicar en internet con Render
 
